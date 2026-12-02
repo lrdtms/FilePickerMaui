@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="FilePickerMaui" assembly-full-name="FilePickerMaui, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" mvid="28c34c9662e84a5e93ff1ebcdf577ea9">
+  <java-to-managed>
+    <entry java-name="crc64049b81be76f7f71a/MainActivity" managed-name="FilePickerMaui.MainActivity, FilePickerMaui" managed-type-token-id="33554442" />
+    <entry java-name="crc64049b81be76f7f71a/MainApplication" managed-name="FilePickerMaui.MainApplication, FilePickerMaui" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64049b81be76f7f71a/MainActivity" managed-name="FilePickerMaui.MainActivity, FilePickerMaui" managed-type-token-id="33554442" />
+    <entry java-name="crc64049b81be76f7f71a/MainApplication" managed-name="FilePickerMaui.MainApplication, FilePickerMaui" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>

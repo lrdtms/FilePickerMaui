@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64049b81be76f7f71a" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="FilePickerMaui.MainActivity, FilePickerMaui">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64049b81be76f7f71a" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="FilePickerMaui.MainApplication, FilePickerMaui" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="FilePickerMaui" module-name="FilePickerMaui.dll">
+    <type assembly-qualified-name="FilePickerMaui.MainActivity, FilePickerMaui, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="filepickermaui.MainActivity" java-key="crc64049b81be76f7f71a.MainActivity" managed-key="FilePickerMaui.MainActivity" partial-assembly-qualified-name="FilePickerMaui.MainActivity, FilePickerMaui" />
+    <type assembly-qualified-name="FilePickerMaui.MainApplication, FilePickerMaui, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="filepickermaui.MainApplication" java-key="crc64049b81be76f7f71a.MainApplication" managed-key="FilePickerMaui.MainApplication" partial-assembly-qualified-name="FilePickerMaui.MainApplication, FilePickerMaui" />
+  </acw-types>
+</api>
